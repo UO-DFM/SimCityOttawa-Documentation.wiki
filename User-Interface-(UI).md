@@ -139,8 +139,8 @@ We define a function that will perform the desired action for each of the intera
     }
 
 ## References
-UI Toolkit: https://docs.unity3d.com/Manual/UIElements.html
-UI Builder: https://docs.unity3d.com/Manual/UIBuilder.html
-UI tutorial: https://docs.unity3d.com/Manual/UIE-HowTo-CreateRuntimeUI.html
+ - UI Toolkit: https://docs.unity3d.com/Manual/UIElements.html
+ - UI Builder: https://docs.unity3d.com/Manual/UIBuilder.html
+ - UI tutorial: https://docs.unity3d.com/Manual/UIE-HowTo-CreateRuntimeUI.html
 
 
