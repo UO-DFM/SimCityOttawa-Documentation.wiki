@@ -76,15 +76,15 @@ Ex.
 
     public class MainMenu : MonoBehaviour{
         public void OnNewGameClicked(){
-            DataPersistenceManger.instance.NewGame();
+            DataPersistenceManager.Instance.NewGame();
         }
 
         public void OnLoadGameClicked(){
-            DataPersistenceManger.instance.LoadGame();
+            DataPersistenceManager.Instance.LoadGame();
         }
 
         public void OnSaveGameClicked(){
-            DataPersistenceManger.instance.SaveGame();
+            DataPersistenceManager.Instance.SaveGame();
         }
     }
 
