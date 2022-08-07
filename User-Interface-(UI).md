@@ -41,7 +41,7 @@ This section describes how the UI is added to a scene. UI can either be an entir
 
 A scene must be created for the UI under the `Assets/Scenes/UI` folder with the name of the UI (ex: ```Assets/Scenes/UI/MainMenu.unity```). The scene will contain a GameObject which must have the `UI document` component referencing the .uxml file and the .asset file. It should also have a `script` component referencing the UI controller script. 
 
-**IMPORTANT NOTE!**
+**IMPORTANT NOTE!**<br/>
 As of right now, the UI Toolkit has a bug with using '%' for sizing. This means setting a size using '%' will default to 'px' and cause problems with the responsiveness of the UI. This can be fixed by changing all '%' sizes to 'px' sizes and ensuring the panel settings file is correctly updated with proper values.
 https://forum.unity.com/threads/button-text-size-in-doesnt-work.1037551/
 
