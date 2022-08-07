@@ -5,6 +5,8 @@ Sim City Ottawa UI should not be generated using any other form of UI building s
 
 The UI Toolkit uses an XML and CSS based approach to generating UI giving the creation of UI a web development feel and approach. These files can be scripted manually or built using the UI Builder (highly recommended).
 
+All UI should be developed using the viewport size of an Iphone SE (375x667) so that we can support smaller viewports while still being able to scale up the UI to larger viewports.
+
 ## File Structure
 
 When creating UI you should be following the file structure below. 
@@ -42,7 +44,7 @@ This section describes how the UI is added to a scene. UI can either be an entir
 A scene must be created for the UI under the `Assets/Scenes/UI` folder with the name of the UI (ex: ```Assets/Scenes/UI/MainMenu.unity```). The scene will contain a GameObject which must have the `UI document` component referencing the .uxml file and the .asset file. It should also have a `script` component referencing the UI controller script. 
 
 ### Panel Settings
-The panel settings file should be updated scale with the screen size and we use the reference size of an Iphone SE (375x667) since we develop our UI based on this phone size. This allows the scalability of 'px' unit sizes when the viewport size changes. See the below note for more details on why we are using 'px' sizing.
+The panel settings file should be updated to scale with the screen size and we use the reference size of an Iphone SE (375x667) since we develop our UI based on this phone size. This allows the scalability of 'px' unit sizes when the viewport size changes. See the below note for more details on why we are using 'px' sizing.
 ![image](https://user-images.githubusercontent.com/54994353/183304096-5fd70533-3249-442a-9ce1-67a34d745fdc.png)
 
 
