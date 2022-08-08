@@ -45,7 +45,7 @@ A scene must be created for the UI under the `Assets/Scenes/UI` folder with the 
 
 ### Panel Settings
 The panel settings file should be updated to scale with the screen size and we use the reference size of an Iphone SE (375x667) since we develop our UI based on this phone size. This allows the scalability of 'px' unit sizes when the viewport size changes. See the below note for more details on why we are using 'px' sizing.
-![image](https://user-images.githubusercontent.com/54994353/183304096-5fd70533-3249-442a-9ce1-67a34d745fdc.png)
+![image](https://user-images.githubusercontent.com/54994353/183532276-a7988e8d-78ba-49c9-99f5-7127a3dffdc9.png)
 
 
 **IMPORTANT NOTE!**<br/>
