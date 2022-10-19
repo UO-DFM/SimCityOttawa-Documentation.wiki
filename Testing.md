@@ -30,8 +30,9 @@ EditMode tests can be found under the ```Assets/Tests/EditMode``` directory and 
 
 1. Create a new file under the proper test folder you want the test to run under. ```Ex: Assets/Tests/EditMode/GameColorTests.cs```
 2. Make sure you are using the following imports
-using System.Collections;
-using System.Collections.Generic;
-using NUnit.Framework;
-using UnityEngine;
-using UnityEngine.TestTools;
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using NUnit.Framework;
+    using UnityEngine;
+    using UnityEngine.TestTools;
