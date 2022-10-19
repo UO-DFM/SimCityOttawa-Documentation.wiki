@@ -28,11 +28,48 @@ EditMode tests can be found under the ```Assets/Tests/EditMode``` directory and 
 
 **Important: Tests should be written as EditMode tests unless callbacks are required then the test should be a PlayMode test. See EditMode Vs PlayMode Tests for more details.** 
 
-1. Create a new file under the proper test folder you want the test to run under. ```Ex: Assets/Tests/EditMode/GameColorTests.cs```
-2. Make sure you are using the following imports
+To write tests, create a new file under the proper test folder you want the test to run under ```Ex: Assets/Tests/EditMode/GameColorTests.cs```. 
+Ensure the following are imported within the file.
 
     using System.Collections;
     using System.Collections.Generic;
     using NUnit.Framework;
     using UnityEngine;
     using UnityEngine.TestTools;
+
+From there you can write your tests, an example of a test file can be seen below
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using NUnit.Framework;
+    using UnityEngine;
+    using UnityEngine.TestTools;
+    
+    public class GameColorTests
+    {
+        
+        [Test]
+        public void getColorHexBodyColorTest()
+        {
+            string hex = GameColors.getColorHexFromList("bodyColor", 0);
+            Assert.AreEqual("#301E10", hex);
+        }
+    
+        [Test]
+        public void getColorHexColorInvalidKeyTest() {
+            string hex = GameColors.getColorHexFromList("HelloWorld!", 0);
+            Assert.AreEqual("#FF00DD", hex);
+        }
+    
+        [Test]
+        public void getColorHexColorNegativeIndexTest() {
+            string hex = GameColors.getColorHexFromList("bodyColor", -10);
+            Assert.AreEqual("#FF00DD", hex);
+        }
+    
+        [Test]
+        public void getColorHexColorOutOfBoundsIndexTest() {
+            string hex = GameColors.getColorHexFromList("bodyColor", 100);
+            Assert.AreEqual("#FF00DD", hex);
+        }
+    }
