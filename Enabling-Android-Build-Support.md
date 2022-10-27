@@ -43,7 +43,10 @@ JAVA_HOME
 
 To install dependencies for the google play games plugin for unity we'll use the sdkmanager cli tool published by android studio.
 
-There is a graphical interface version of this tool packaged with android studio, however, the names of specific dependencies may differ.
+_There is a graphical interface version of this tool packaged with android studio, however, the names of specific dependencies may differ._
+
+The sdkmanager cli is installed with android build support in your unity editor installation
+Simply add the following to the Path to access the cli
 
 ```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\tools```
 
