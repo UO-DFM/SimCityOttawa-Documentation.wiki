@@ -46,7 +46,9 @@ To install dependencies for the google play games plugin for unity we'll use the
 There is a graphical interface version of this tool packaged with android studio, however, the names of specific dependencies may differ.
 
 ```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\tools```
+
 ```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\tools\bin```
+
 ```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools```
 
 Once the cli has been installed and added to your PATH, open up power shell and run ```sdkmanager --list``` to see the packages currently installed on your system.
