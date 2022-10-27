@@ -2,10 +2,11 @@
 
 ## Prepare your device
 
- 1. Enable developer mode on your device
- 2. Connect your device to your computer with a cable capable of data transfer
- 3. Set USB for file transfer
- 4. If prompted trust the connected computer
+1. Enable developer mode on your device
+2. Enable USB Debugging
+3. Connect your device to your computer with a cable capable of data transfer
+4. Set USB for file transfer
+5. If prompted trust the connected computer
 
 ## Unity Setup
 
