@@ -45,7 +45,7 @@ To install dependencies for the google play games plugin for unity we'll use the
 
 There is a graphical interface version of this tool packaged with android studio, however, the names of specific dependencies may differ.
 
-To avoid installing android studio we'll use the CLI version found [here]("https://developer.android.com/studio/command-line/sdkmanager")
+To avoid installing android studio we'll use the CLI version found [here](https://developer.android.com/studio/command-line/sdkmanager)
 
 Once the cli has been installed and added to your PATH, open up power shell and run ```sdkmanager --list``` to see the packages currently installed on your system.
 
