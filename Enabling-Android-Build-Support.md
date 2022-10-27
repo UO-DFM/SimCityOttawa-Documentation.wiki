@@ -31,6 +31,14 @@ In order for Unity to leverage these tools we must register their locations as e
 
 ![image](https://user-images.githubusercontent.com/22335141/198376361-1f4788fc-e78e-4b27-aacc-61556aff4444.png)
 
+Set the following Environment Variables
+
+ANDROID_HOME
+```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK```
+
+JAVA_HOME
+```C:\Program Files\Unity\Hub\Editor\2021.3.11f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK```
+
 ## Google play plugin Dependencies
 
 To install dependencies for the google play games plugin for unity we'll use the sdkmanager cli tool published by android studio.
