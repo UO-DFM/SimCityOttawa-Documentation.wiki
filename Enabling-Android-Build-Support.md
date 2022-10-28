@@ -11,6 +11,7 @@
 ## Unity Setup
 
  1. File > Build Settings
+
  Ensure the platform is set to android, then click switch platform in the bottom right if necessary
  Next to Run Device ensure your device appears in the drop-down menu, otherwise, refresh
  ![image](https://user-images.githubusercontent.com/22335141/198097305-20504001-056e-400b-bd59-fe24d1b15f6b.png)
