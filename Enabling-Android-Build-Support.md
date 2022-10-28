@@ -10,15 +10,28 @@
 
 ## Unity Setup
 
+
+
  1. File > Build Settings
- Next to Run Device ensure your device appears in the drop-down menu,  otherwise, refresh
+ Ensure the platform is set to android, then click switch platform in the bottom right if necessary
+ Next to Run Device ensure your device appears in the drop-down menu, otherwise, refresh
  ![image](https://user-images.githubusercontent.com/22335141/198097305-20504001-056e-400b-bd59-fe24d1b15f6b.png)
- 2. If building for production/publication, ensure you are building using the registered key store. The key store file along with the password should be provided to you by one of the developers on the team. It is important that this key is not committed to the source code and is kept private.
+
+## Key Store Signing
+If building for production/publication, ensure you are building using the registered key store. The key store file along with the password should be provided to you by one of the developers on the team. It is important that this key is not committed to the source code and is kept private.
  
 Edit > Project Settings > Player Settings > Publishing Settings
 ![image](https://user-images.githubusercontent.com/22335141/198098463-e01bcb71-01d3-4c82-9a4c-932ca6d1fc97.png)
-If building for test purposes, the debug key will work just fine, simply uncheck Custom Keystore
+
+If building for test purposes, the debug key will work just fine, simply uncheck Custom Keystore and the game with be signed using the debug key store located at.
+
+C:\Users\%User%\.android\debug.keystore
+
+Overwrite this debug.keystore with one that has been registered as an oAuth Client in the google cloud console
+
 ![image](https://user-images.githubusercontent.com/22335141/198098696-0077ab22-a096-4dd6-bfab-e29a339fc18a.png)
+
+
 ## Install Dependencies
 In order to build the project correctly, there are a number of dependencies that must be installed on your development machine.
 
