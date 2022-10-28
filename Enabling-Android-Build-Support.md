@@ -28,6 +28,8 @@ If building for test purposes, the debug key will work just fine, simply uncheck
 
 Overwrite this debug.keystore with one that has been registered as an oAuth Client in the google cloud console
 
+If you'd like to generate your own debug key follow the instructions [here](https://codewithandrea.com/articles/keytool-command-not-found-how-to-fix-windows-macos/)
+
 ![image](https://user-images.githubusercontent.com/22335141/198098696-0077ab22-a096-4dd6-bfab-e29a339fc18a.png)
 
 
@@ -78,7 +80,6 @@ The plugins readme currently lists the following required dependencies
     Local Maven repository for Support Libraries (Also known as Android Support Repository) (extras;android;m2repository)
     Google Repository (extras;google;m2repository)
     Android 6.0 (API 23) (this does not affect the min SDK version) (platforms;android-23). 
-
 
 To install any missing packages, simply use the command below replacing PATH with the path shown in the sdkmanager next to the desired package.
 
