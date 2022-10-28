@@ -10,8 +10,6 @@
 
 ## Unity Setup
 
-
-
  1. File > Build Settings
  Ensure the platform is set to android, then click switch platform in the bottom right if necessary
  Next to Run Device ensure your device appears in the drop-down menu, otherwise, refresh
@@ -25,7 +23,7 @@ Edit > Project Settings > Player Settings > Publishing Settings
 
 If building for test purposes, the debug key will work just fine, simply uncheck Custom Keystore and the game with be signed using the debug key store located at.
 
-C:\Users\%User%\.android\debug.keystore
+```C:\Users\%User%\.android\debug.keystore```
 
 Overwrite this debug.keystore with one that has been registered as an oAuth Client in the google cloud console
 
