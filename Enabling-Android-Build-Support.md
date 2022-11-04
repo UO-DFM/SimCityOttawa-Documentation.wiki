@@ -71,7 +71,7 @@ Simply add the following to the Path to access the cli
 
 Once the cli has been installed and added to your PATH, open up power shell with administrator priviledges and run ```sdkmanager --list``` to see the packages currently installed on your system.
 
-Note: if you get the following error, see the following [stack overflow link](https://stackoverflow.com/questions/65262340/cmdline-tools-could-not-determine-sdk-root)
+Note: if you get the 'Could not determine SDK root' error, see the following [stack overflow link](https://stackoverflow.com/questions/65262340/cmdline-tools-could-not-determine-sdk-root)
 
 ![image](https://user-images.githubusercontent.com/22335141/198377648-270fd1b2-0fbe-40e0-9ecb-304e252544c5.png)
 
