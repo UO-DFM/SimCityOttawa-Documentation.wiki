@@ -94,7 +94,9 @@ Based on instructions found at https://youtu.be/80-nE7ichvk.
 * Unity Editor (2019 or later)
 * Xcode
 * Cocoapods
+
 _To install cocoapods type the following command into your Terminal window:_
+
 ```sudo gem install cocoapods```
 
 ## Build Application
