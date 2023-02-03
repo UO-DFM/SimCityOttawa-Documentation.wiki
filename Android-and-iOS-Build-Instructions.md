@@ -109,6 +109,8 @@ _To install cocoapods type the following command into your Terminal window:_
 > * Select folder to save build to in "Where:" field
 > * Save
 
+<img width="642" alt="Screen Shot 2023-02-03 at 2 25 52 PM" src="https://user-images.githubusercontent.com/55166480/216690709-0a82c936-6bae-4ea9-b9e0-6a058292b4ab.png">
+
 ## Sideload Application
 
 1. Open Xcode
