@@ -1,4 +1,4 @@
-# How to build and test on Android!
+# Android Build Instructions
 
 ## Prepare your device
 
@@ -86,3 +86,39 @@ The plugins readme currently lists the following required dependencies
 To install any missing packages, simply use the command below replacing PATH with the path shown in the sdkmanager next to the desired package.
 
 ```sdkmanager --install "PATH"```
+
+# iOS Build Instructions
+
+## Required Installations
+* Unity Editor (2019 or later)
+* Xcode
+* Cocoapods
+_To install cocoapods type the following command into your Terminal window:_
+```sudo gem install cocoapods```
+
+## Build Application
+
+1. Change Build Platform
+> File -> Build Settings... -> Platform -> iOS -> Switch Platform
+2. Build Application
+> File -> Build Settings... -> Platform -> iOS -> Build
+> * Enter build name in "Save As:" field
+> * Select folder to save build to in "Where:" field
+> * Save
+
+## Sideload Application
+
+1. Open Xcode
+> * Navigate to build saved in previous step
+> * Open Unity-iPhone.xcodeproj
+2. Configure Xcode
+> Xcode -> Preferences... -> Accounts
+> * Add AppleID account
+> Unity-iPhone -> Signing & Capabilites -> Select "Automatically manage signing" -> Select development team
+3. Load Application
+> * Plug iPhone into computer
+> * Trust Computer if prompted
+> * Enable Developer Mode
+> Settings -> Privacy & Security -> Security -> Developer Mode -> Enable -> Restart
+> * Select phone as target device
+> * Select "Play Button"
