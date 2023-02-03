@@ -88,6 +88,7 @@ To install any missing packages, simply use the command below replacing PATH wit
 ```sdkmanager --install "PATH"```
 
 # iOS Build Instructions
+Based on instructions found at https://youtu.be/80-nE7ichvk.
 
 ## Required Installations
 * Unity Editor (2019 or later)
