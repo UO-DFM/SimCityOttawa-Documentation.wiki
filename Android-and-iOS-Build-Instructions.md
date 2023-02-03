@@ -127,3 +127,5 @@ _To install cocoapods type the following command into your Terminal window:_
 > Settings -> Privacy & Security -> Security -> Developer Mode -> Enable -> Restart
 > * Select phone as target device
 > * Select "Play Button"
+> * Trust developer
+> Settings -> General -> VPN & Device Management -> Developer App -> Trust
