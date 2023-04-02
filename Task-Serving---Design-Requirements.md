@@ -3,7 +3,8 @@
 Tasks are randomized events with certain characteristics that have an impact to the player score. They require the users input to make a decision which affect the player score based on player values.
 
 ## Design
-* Tasks all have a category
+* Tasks include a scenario description and a set of decision choices
+* Tasks are all associated with one or more categories
 * Tasks are created by the physician team
 
 ## Types
