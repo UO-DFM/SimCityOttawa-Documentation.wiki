@@ -22,12 +22,15 @@ Consolidation of all requirements for the Sim City Ottawa game.
 
 * The calendar must not contain any conflicts
 * The game will detect conflicts after each work event is setup by the player
-* The game shall allow players to resolve conflicts by choosing an action on an event and keeping the other
+* The game shall allow the player to resolve conflicts by choosing which event(s) to keep
+* The game shall allow the player to choose an action for the event that they are removing
 * The player must resolves all conflicts before continuing the game
 
 ### Task Serving
 
+* The game shall detect conflicts that arise for each task
 * Tasks must replace existing events in the calendar if accepted by the player
+* Accepted tasks must be added to the players schedule and calendar
 * Tasks should be served to the players conditionally based on a categorization
 * List of tasks shall be stored locally on device
 
