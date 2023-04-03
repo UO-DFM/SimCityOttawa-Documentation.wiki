@@ -6,7 +6,7 @@ Consolidation of all requirements for the Sim City Ottawa game.
 
 ### Work Scheduling
 
-* The game shall allow the player to change their work schedule every in game 3 months
+* The game shall allow the player to change their work schedule every in game 4 months
 * The game shall ensure that the player sets up a clinic schedule
 * The game shall allow the player to setup additional work events including ER, Obstetrics, and Hospitalist
 * The game shall allow the player to choose to participate in academic or scholarly activities
