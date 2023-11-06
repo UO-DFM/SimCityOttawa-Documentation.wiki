@@ -1,0 +1,4 @@
+- Moq: This package is required for our tests to have the ability to mock classes. The **dependencies** of Moq are as follows:
+  - Castle.Core
+  - System.Diagnostics.EventLog
+  - System.Security.Principle.Windows
