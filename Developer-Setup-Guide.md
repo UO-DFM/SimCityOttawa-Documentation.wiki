@@ -1,6 +1,14 @@
 # Setup Guide
 This guide aims to list the platforms and software required to start working on this project.
 
+## Repositories and Project Pages
+The following repositories and project management pages are used to manage and deliver this project:
+[Main Repository](https://github.com/UO-DFM/SimCityOttawa)
+[Documentation Repository](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki)
+[Asset Repository](https://github.com/UO-DFM/SimCityOttawaAssets)
+[GitHub Project Management Page](https://github.com/orgs/UO-DFM/projects/2)
+[Unity Cloud Dashboard](https://cloud.unity.com/home/organizations/3573943062411)
+
 ## Unity and Unity Hub
 VER: 2021.2.12f1
 1. Install the Unity game engine (https://unity.com/)
