@@ -4,6 +4,7 @@
 # Developer Resources
 
 ## Developer Setup and Guides
+[Developer Setup Guide](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Developer-Setup-Guide)
 [Requirements](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Requirements) \
 [Sim City Ottawa Future Development Tasks](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Sim-City-Ottawa-Future-Development-Tasks) \
 [3D Models](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/3D-Models) \
