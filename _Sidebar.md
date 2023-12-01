@@ -2,6 +2,7 @@
 
 ## Player Guide (For Instructors)
 [Tasks System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Tasks-System) 
+
 [Conflict System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Conflict-System)
 
 # Developer Resources
