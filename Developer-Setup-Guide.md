@@ -22,7 +22,8 @@ VER: 2021.2.12f1
 6. Navigate to where this repository was cloned and select the SimCityOttawa folder 
 ![image](https://user-images.githubusercontent.com/54994353/154858726-6a7c7353-a4d3-48f7-842a-07eef62f9972.png)
 7. Open the project
-8. Once the project has been opened in the Editor click the play button at the top to run the game.
+8. Navigate to the StartScreen scene under Assets/Scenes/UI
+9. Click the play button at the top to run the game.
 ![image](https://user-images.githubusercontent.com/54994353/154859118-b0e9cce9-01f1-4fbc-8fdc-f96cd8a685d7.png)
 
 ## Unity Gaming Services
@@ -33,3 +34,9 @@ VER: 2021.2.12f1
 5. Use the Dashboard and corresponding service pages (eg. Cloud Save) to manage the cloud aspects of the game
 
 ## Xcode and Apple Developer Account
+You can install Xcode through the App Store on your Macbook device. For iOS building and Xcode testing, please refer to the [iOS Building and TestFlight](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/iOS-Building-and-TestFlight) page. 
+
+In order to maintain builds for TestFlight, you will require the access to UO-DFM's Apple Developer account (pmodfmapple@gmail.com). 
+1. Please contact the administrator of the project for requesting access. 
+2. Once you have access to the the Apple account, login to App Store Connect for TestFlight management. (https://appstoreconnect.apple.com/login)
+3. Detailed steps for uploading new builds to TestFlight is included in [iOS Building and TestFlight](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/iOS-Building-and-TestFlight)
