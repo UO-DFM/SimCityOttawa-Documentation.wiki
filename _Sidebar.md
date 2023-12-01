@@ -1,5 +1,7 @@
 # Player Resources
-[Player Guide (For Instructors)](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Player-Guide-(For-Instructors)) 
+
+## Player Guide (For Instructors)
+[Tasks System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Tasks-System) 
 
 # Developer Resources
 
