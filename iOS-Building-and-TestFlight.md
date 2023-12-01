@@ -42,26 +42,56 @@ In Unity Editor:
 > * Navigate to build folder saved in previous step
 > * Open Unity-iPhone.xcodeproj
 2. Configure Xcode
-> Xcode -> Preferences... -> Accounts
+> Xcode -> Setting... -> Accounts
 > * Add AppleID account
 > Unity-iPhone -> Signing & Capabilites -> Select "Automatically manage signing" -> Select development team
 3. Load Application (This step is for local testing, skip if uploading to TestFlight)
 > * Plug iPhone into computer
 > * Trust Computer if prompted
-> * Enable Developer Mode
+> * Enable Developer Mode 
+
 > Settings -> Privacy & Security -> Security -> Developer Mode -> Enable -> Restart
 > * Select phone as target device
 > * Select "Play Button"
 > * Trust developer
+
 > Settings -> General -> VPN & Device Management -> Developer App -> Trust
+
+## Upload Build to TestFight
+
 Based on instructions found at https://youtu.be/6VuLukGpNv8?si=wQIPydrrApp3GSie.
 
-## Managing TestFlight Configurations
+1. Open Xcode
+> Open Existing Project...
+> * Navigate to desired build folder
+> * Open Unity-iPhone.xcodeproj
+2. Sign in to DFM's Apple account
+> Xcode -> Setting... -> Accounts
+> * Sign in
+3. Configure Xcode
+> Unity-iPhone -> Signing & Capabilities -> Select "Automatically manage signing" -> Select development team
+4. Create and Distribute Archive
+> Product -> Archive
+> * Wait for build to finish and Archives tab should pop up
 
-## Upload Builds
+> Distribute App -> TestFlight & App Store -> Distribute
+> * Wait for upload to be complete
+<img width="857" alt="image" src="https://github.com/UO-DFM/SimCityOttawa-Documentation/assets/39708542/9e68605e-0a19-44db-b1af-50abc1a6e636">
 
-## How to play (For test users)
+## Manage Build in TestFight
 
-## Internal Testers
+1. Login to App Store Connect (https://appstoreconnect.apple.com/)
+> My Apps -> SimCityOttawa -> TestFlight
+2. Configure Build
+> Under Version X.X.X -> Status -> Click 'Manage' -> Select 'None of the algorithms mentioned above' -> Save
+<img width="473" alt="image" src="https://github.com/UO-DFM/SimCityOttawa-Documentation/assets/39708542/f5d36979-f915-453e-97c2-020b46c6a7cf">
 
-## External Testers
+> Click on the build
+> * Add a description for "Test Details"
+
+> Go back to Builds page
+> * Add external tester group
+> * Wait for build to be approved for external testing
+<img width="660" alt="image" src="https://github.com/UO-DFM/SimCityOttawa-Documentation/assets/39708542/576553ac-7a2d-450a-976c-b5104806f8f8">
+
+
