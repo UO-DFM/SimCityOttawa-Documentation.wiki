@@ -1,9 +1,9 @@
 # Player Resources
 
 ## Player Guide (For Instructors)
-[Tasks System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Tasks-System) 
-
-[Conflict System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Conflict-System)
+[Tasks System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Tasks-System) \
+[Conflict System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Conflict-System) \
+[Work Schedule System](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Work-Schedule-System)
 
 # Developer Resources
 
