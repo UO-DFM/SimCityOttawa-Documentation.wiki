@@ -18,7 +18,8 @@
 [Play Mode Debugging](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Play-Mode-Debugging) \
 [Android Build Instructions](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Android-Build-Instructions) \
 [iOS Building and TestFlight](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/iOS-Building-and-TestFlight) \
-[Sim City Ottawa Final Demo 2022](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Sim-City-Ottawa-Final-Demo-2022) 
+[Sim City Ottawa Final Demo 2022](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Sim-City-Ottawa-Final-Demo-2022) \
+[Frontend Development](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Frontend-Development)
 
 ## Game Systems
 [Architecture](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Architecture) \
