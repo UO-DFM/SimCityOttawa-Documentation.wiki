@@ -22,7 +22,7 @@ VER: 2021.2.12f1
 6. Navigate to where this repository was cloned and select the SimCityOttawa folder 
 ![image](https://user-images.githubusercontent.com/54994353/154858726-6a7c7353-a4d3-48f7-842a-07eef62f9972.png)
 7. Open the project
-8. Navigate to the StartScreen scene under Assets/Scenes/UI
+8. Under the Project tab, navigate to the 'StartScreen' scene under (/Assets/Scenes/UI) and open it
 9. Click the play button at the top to run the game.
 ![image](https://user-images.githubusercontent.com/54994353/154859118-b0e9cce9-01f1-4fbc-8fdc-f96cd8a685d7.png)
 
