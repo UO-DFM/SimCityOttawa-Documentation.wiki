@@ -6,6 +6,8 @@ Currently, the game is only being distributed to players via Apple's TestFlight 
 # iOS Build Instructions
 Based on instructions found at https://youtu.be/80-nE7ichvk.
 
+Important: To successfully build the game, you will require admin/owner role to the project for your unity account.
+
 ## Required Installations
 * Unity Editor (2019 or later)
 * Xcode
