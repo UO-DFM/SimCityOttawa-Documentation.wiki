@@ -91,7 +91,8 @@ Based on instructions found at https://youtu.be/6VuLukGpNv8?si=wQIPydrrApp3GSie.
 > Click on the build
 > * Add a description for "Test Details"
 
-> Go back to Builds page
+3. Add tester groups to the build
+> Under Version X.X.X -> Groups -> Click plus button
 > * Add external tester group
 > * Wait for build to be approved for external testing
 <img width="660" alt="image" src="https://github.com/UO-DFM/SimCityOttawa-Documentation/assets/39708542/576553ac-7a2d-450a-976c-b5104806f8f8">
