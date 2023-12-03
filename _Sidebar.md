@@ -30,4 +30,5 @@
 
 ## Gameplay Features
 [Calendar Scheduling Design](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Calendar-Scheduling-Design) \
-[Commitments Design](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Commitments-Design) 
+[Commitments Design](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Commitments-Design) \
+[Schedule Creator](https://github.com/UO-DFM/SimCityOttawa-Documentation/wiki/Schedule-Creator-Design) 
