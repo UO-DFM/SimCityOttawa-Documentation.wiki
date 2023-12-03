@@ -97,4 +97,9 @@ Based on instructions found at https://youtu.be/6VuLukGpNv8?si=wQIPydrrApp3GSie.
 > * Wait for build to be approved for external testing
 <img width="660" alt="image" src="https://github.com/UO-DFM/SimCityOttawa-Documentation/assets/39708542/576553ac-7a2d-450a-976c-b5104806f8f8">
 
+## Open Existing Archive Builds
 
+1. Open Xcode
+2. Load build
+3. Open Archives
+> Window -> Organizer
