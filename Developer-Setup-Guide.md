@@ -9,7 +9,7 @@ The following repositories and project management pages are used to manage and d
 [GitHub Project Management Page](https://github.com/orgs/UO-DFM/projects/2) \
 [Unity Cloud Dashboard](https://cloud.unity.com/home/organizations/3573943062411)
 
-## Unity and Unity Hub
+## Loading and Running Project in Unity
 VER: 2021.2.12f1
 1. Install the Unity game engine (https://unity.com/)
 2. In the Unity Hub, where the installer is installed, click on the gear and select "Add Modules"
