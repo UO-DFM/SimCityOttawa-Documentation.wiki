@@ -9,7 +9,7 @@
    1. The pull request will be rebased and squashed
 5. Delete the branch
 
-develop vs. main
+### develop vs. main
 * main is used for stable releases intended for public use
 * develop is used for stable development versions for testing or integration
 
